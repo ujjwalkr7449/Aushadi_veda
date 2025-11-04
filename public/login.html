@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Aushadi Veda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gray-100">
+  <div class="bg-white shadow-lg rounded-xl p-8 w-full max-w-md">
+    <h2 class="text-2xl font-bold text-center text-gray-800 mb-6">Login</h2>
+    
+    <form id="loginForm">
+      <div class="mb-4">
+        <label class="block text-gray-600">Email</label>
+        <input type="email" id="email" required
+               class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring focus:ring-primary">
+      </div>
+
+      <div class="mb-4">
+        <label class="block text-gray-600">Password</label>
+        <input type="password" id="password" required
+               class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring focus:ring-primary">
+      </div>
+
+      <button type="submit" 
+              class="w-full bg-primary text-white py-2 rounded-lg hover:bg-primary/90">
+        Login
+      </button>
+    </form>
+
+    <p class="mt-4 text-center text-sm text-gray-600">
+      Don't have an account? <a href="joinNow.html" class="text-primary">Join Now</a>
+    </p>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+
+      try {
+        const res = await fetch("http://localhost:5000/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, password })
+        });
+
+        const data = await res.json();
+        if (res.ok) {
+          alert("Login successful!");
+          window.location.href = "homeresponsive.html"; // redirect to homepage
+        } else {
+          alert(data.message || "Login failed");
+        }
+      } catch (err) {
+        console.error(err);
+        alert("Something went wrong. Try again later.");
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ilaj-bil-Dawa - UnaniCare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D5A27',
+                        secondary: '#8B4513'
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '4px',
+                        DEFAULT: '8px',
+                        md: '12px',
+                        lg: '16px',
+                        xl: '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        full: '9999px',
+                        button: '8px'
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        :where([class^='ri-'])::before {
+            content: '\f3c2';
+        }
+
+        .pacifico-font {
+            font-family: 'Pacifico', cursive;
+        }
+
+        header nav a:hover {
+            color: #2d5a27;
+        }
+    </style>
+</head>
+
+<body class="bg-white min-h-screen font-sans text-gray-800">
+    <header class="sticky top-0 bg-white shadow z-50">
+        <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+            <a href="unani.html" class="text-primary text-3xl pacifico-font font-bold">UnaniCare</a>
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="unani.html#home" class="hover:text-primary transition">Home</a></li>
+                <li><a href="unani.html#about" class="hover:text-primary transition">About</a></li>
+                <li><a href="unani.html#treatments" class="hover:text-primary transition">Treatments</a></li>
+                <li><a href="unani.html#services" class="hover:text-primary transition">Services</a></li>
+                <li><a href="unani.html#contact" class="hover:text-primary transition">Contact</a></li>
+            </ul>
+            <a href="unani.html#contact" class="hidden md:inline-block bg-primary text-white px-5 py-2 rounded-button hover:bg-primary/90 transition font-semibold">Book Appointment</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="relative h-[500px] flex items-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aGVyYmFsJTIwbWVkaWNpbmV8ZW58MHx8MHx8fDA%3D');">
+            <div class="absolute inset-0 bg-primary/70"></div>
+            <div class="container mx-auto px-6 relative z-10 max-w-4xl text-white text-center">
+                <h1 class="text-5xl font-bold mb-6">Ilaj-bil-Dawa</h1>
+                <p class="text-xl mb-8">Pharmacotherapy: Healing with Natural Medicines in Unani Tradition</p>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6 text-primary">What is Ilaj-bil-Dawa?</h2>
+                        <p class="text-gray-600 mb-6">Ilaj-bil-Dawa, or Pharmacotherapy, is a vital component of Unani medicine that utilizes natural medicines derived from herbs, minerals, and animal sources to restore the body's balance and health. This approach emphasizes the use of time-tested formulations and remedies to treat various ailments effectively and safely.</p>
+                        <p class="text-gray-600 mb-6">The term "Dawa" means medicine, reflecting the focus on therapeutic substances that work in harmony with the body's natural processes.</p>
+                    </div>
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aGVyYmFsJTIwbWVkaWNpbmV8ZW58MHx8MHx8fDA%3D" alt="Herbal Medicine" class="w-full h-96 object-cover rounded-lg shadow-lg" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <h2 class="text-3xl font-bold text-center mb-16 text-primary">Key Aspects of Ilaj-bil-Dawa</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-leaf-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Herbal Medicines</h3>
+                        <p class="text-gray-600 mb-4">Use of plant-based remedies prepared through traditional methods to treat various health conditions.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-flask-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Mineral & Animal Products</h3>
+                        <p class="text-gray-600 mb-4">Incorporation of minerals and animal-derived substances in formulations for enhanced therapeutic effects.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-time-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Preparation & Dosage</h3>
+                        <p class="text-gray-600 mb-4">Careful preparation, standardization, and dosage determination to ensure safety and efficacy.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-heart-pulse-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Personalized Treatment</h3>
+                        <p class="text-gray-600 mb-4">Tailoring medicines and treatment plans according to individual temperament and health status.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-shield-check-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Safety & Side Effects</h3>
+                        <p class="text-gray-600 mb-4">Emphasis on natural, safe remedies with minimal side effects compared to synthetic drugs.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-emotion-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Holistic Healing</h3>
+                        <p class="text-gray-600 mb-4">Integration of pharmacotherapy with lifestyle and dietary modifications for comprehensive care.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGhlcmJhbCUyMG1lZGljaW5lfGVufDB8fDB8fHww" alt="Herbal Medicine" class="w-full h-96 object-cover rounded-lg shadow-lg" />
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6 text-primary">Benefits of Ilaj-bil-Dawa</h2>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Natural Remedies:</strong> Utilizes plant, mineral, and animal-based medicines with a long history of safe use.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Effective Treatment:</strong> Addresses a wide range of acute and chronic health conditions.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Minimal Side Effects:</strong> Safer alternatives to synthetic pharmaceuticals.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Holistic Approach:</strong> Combines medicines with lifestyle and dietary guidance for comprehensive healing.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Personalized Care:</strong> Tailored treatments based on individual constitution and health needs.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-primary text-white">
+            <div class="container mx-auto px-6 max-w-4xl text-center">
+                <h2 class="text-3xl font-bold mb-6">Experience the Healing Power of Natural Medicines</h2>
+                <p class="text-xl mb-8">Explore how Ilaj-bil-Dawa can restore your health through trusted Unani pharmacotherapy.</p>
+                <a href="unani.html#contact" class="inline-block bg-white text-primary px-8 py-3 rounded-button hover:bg-gray-100 transition text-lg font-semibold">Schedule Your Consultation</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">UnaniCare</h3>
+                    <p class="text-gray-400">Providing holistic healthcare through ancient Unani wisdom and modern medical understanding.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="unani.html#about" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="unani.html#treatments" class="hover:text-white transition">Treatments</a></li>
+                        <li><a href="unani.html#services" class="hover:text-white transition">Services</a></li>
+                        <li><a href="unani.html#contact" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Consultation & Diagnosis</li>
+                        <li>Chronic Disease Management</li>
+                        <li>Women's Health</li>
+                        <li>Detoxification Therapy</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>+91 98765 43210</p>
+                        <p>info@unanicare.com</p>
+                        <p>123 Wellness Lane<br>Indore, MP - 452001</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 UnaniCare. All rights reserved. | Designed for holistic healthcare.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

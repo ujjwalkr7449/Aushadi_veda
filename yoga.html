@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B5CF6',
+                        secondary: '#F0E6FF'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        .class-card:hover .overlay {
+            opacity: 1;
+        }
+
+        .instructor-scroll::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-white">
+    <section class="relative overflow-hidden">
+        <div class="container mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 z-10">
+                <h1 class="text-5xl font-bold mb-6 leading-tight">Find Your Inner Peace Through Yoga</h1>
+                <p class="text-lg text-gray-600 mb-8">Experience transformation through mindful movement. Join our
+                    community of practitioners and discover the perfect balance of body, mind, and spirit.</p>
+               <a href="https://youtu.be/149Iac5fmoE?t=4"> <button
+                    class="px-8 py-3 bg-primary text-white !rounded-button text-lg hover:bg-primary/90 transition-colors whitespace-nowrap">Get
+                    Started Today</button></a>
+            </div>
+            <div class="flex-1">
+                <img src="https://public.readdy.ai/ai/img_res/cafb4f71ed63457c564ffb44d5b1feeb.jpg"
+                    class="w-full h-auto rounded-2xl shadow-xl" alt="Yoga Practice">
+            </div>
+        </div>
+    </section>
+    <section id="classes" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Types of Yoga</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="class-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://public.readdy.ai/ai/img_res/24a1915529f2a648fd945c16d0757338.jpg"
+                            class="w-full h-48 object-cover" alt="Hatha Yoga">
+                    </div>
+                    <div class="p-6">
+                       <a href="des_Hatha_Yoga.html"> <h3 class="text-xl font-semibold mb-2">Hatha Yoga</h3></a>
+                        <p class="text-gray-600 mb-4">Perfect for beginners, focusing on basic postures and breathing
+                            techniques.</p>
+                        <button class="text-primary hover:text-primary/80 font-medium cursor-pointer"><a href="https://youtu.be/jsbAwAJz4tM?t=35">Learn More
+                            →</button></a>
+                    </div>
+                </div>
+                <div class="class-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://public.readdy.ai/ai/img_res/c116d864a436d6f53fa3a771dbd2dec7.jpg"
+                            class="w-full h-48 object-cover" alt="Vinyasa Flow">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Vinyasa Flow</h3>
+                        <p class="text-gray-600 mb-4">Dynamic sequences that synchronize breath with movement.</p>
+                        <button class="text-primary hover:text-primary/80 font-medium cursor-pointer"><a href="https://youtu.be/c3dpGJMRHI0?t=4">Learn More
+                            →</button></a>
+                    </div>
+                </div>
+                <div class="class-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://public.readdy.ai/ai/img_res/4f17ffb825bbf4a14189daad98f23f96.jpg"
+                            class="w-full h-48 object-cover" alt="Yin Yoga">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Yin Yoga</h3>
+                        <p class="text-gray-600 mb-4">Slow-paced style holding poses for longer periods of time.</p>
+                        <button class="text-primary hover:text-primary/80 font-medium cursor-pointer"><a href="https://youtu.be/sVqH6qPDdh0?t=4">Learn More
+                            →</button></a>
+                    </div>
+                </div>
+                <div class="class-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://public.readdy.ai/ai/img_res/85b089a9ee738ed7c83209fde4741315.jpg"
+                            class="w-full h-48 object-cover" alt="Ashtanga Yoga">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Ashtanga Yoga</h3>
+                        <p class="text-gray-600 mb-4">Rigorous style following a specific sequence of postures, building
+                            strength and flexibility.</p>
+                        <button class="text-primary hover:text-primary/80 font-medium cursor-pointer"><a href="https://youtu.be/pzSLOAsd0uU?t=2">Learn More
+                            →</button></a>
+                    </div>
+                </div>
+                <div class="class-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://public.readdy.ai/ai/img_res/7bf83421e8aba64dab74d139074d287b.jpg"
+                            class="w-full h-48 object-cover" alt="Restorative Yoga">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Restorative Yoga</h3>
+                        <p class="text-gray-600 mb-4">Gentle, healing practice using props to support the body in
+                            restful poses.</p>
+                        <button class="text-primary hover:text-primary/80 font-medium cursor-pointer"><a href="https://youtu.be/ifH3uFL3-YU?t=2">Learn More
+                            →</button></a>
+                    </div>
+                </div>
+                <div class="class-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://public.readdy.ai/ai/img_res/0634c53d1202200992a52e0ab942aae6.jpg"
+                            class="w-full h-48 object-cover" alt="Kundalini Yoga">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Kundalini Yoga</h3>
+                        <p class="text-gray-600 mb-4">Spiritual practice combining meditation, breathing techniques, and
+                            dynamic movements.</p>
+                        <button class="text-primary hover:text-primary/80 font-medium cursor-pointer"><a href="https://youtu.be/-DO_GgchYPA?t=2">Learn More
+                            →</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="benefits" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1">
+                    <h2 class="text-3xl font-bold mb-8">Benefits of Regular Practice</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-1">
+                                <i class="ri-mental-health-line text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Improved Mental Clarity</h3>
+                                <p class="text-gray-600">Regular practice helps reduce stress and anxiety while
+                                    improving focus and mental clarity.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-1">
+                                <i class="ri-heart-pulse-line text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Enhanced Physical Health</h3>
+                                <p class="text-gray-600">Strengthen your body, improve flexibility, and boost your
+                                    immune system.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center mt-1">
+                                <i class="ri-emotion-happy-line text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Better Sleep Quality</h3>
+                                <p class="text-gray-600">Develop better sleep patterns and wake up feeling refreshed and
+                                    energized.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1">
+                    <img src="https://public.readdy.ai/ai/img_res/3203fd74273462a94ab551e40dc82951.jpg"
+                        class="w-full rounded-2xl shadow-xl" alt="Yoga Benefits">
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ilaj-bil-Ghiza - UnaniCare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D5A27',
+                        secondary: '#8B4513'
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '4px',
+                        DEFAULT: '8px',
+                        md: '12px',
+                        lg: '16px',
+                        xl: '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        full: '9999px',
+                        button: '8px'
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        :where([class^='ri-'])::before {
+            content: '\f3c2';
+        }
+
+        .pacifico-font {
+            font-family: 'Pacifico', cursive;
+        }
+
+        header nav a:hover {
+            color: #2d5a27;
+        }
+    </style>
+</head>
+
+<body class="bg-white min-h-screen font-sans text-gray-800">
+    <header class="sticky top-0 bg-white shadow z-50">
+        <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+            <a href="unani.html" class="text-primary text-3xl pacifico-font font-bold">UnaniCare</a>
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="unani.html#home" class="hover:text-primary transition">Home</a></li>
+                <li><a href="unani.html#about" class="hover:text-primary transition">About</a></li>
+                <li><a href="unani.html#treatments" class="hover:text-primary transition">Treatments</a></li>
+                <li><a href="unani.html#services" class="hover:text-primary transition">Services</a></li>
+                <li><a href="unani.html#contact" class="hover:text-primary transition">Contact</a></li>
+            </ul>
+            <a href="unani.html#contact" class="hidden md:inline-block bg-primary text-white px-5 py-2 rounded-button hover:bg-primary/90 transition font-semibold">Book Appointment</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="relative h-[500px] flex items-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Zm9vZHxlbnwwfHwwfHx8MA%3D%3D');">
+            <div class="absolute inset-0 bg-primary/70"></div>
+            <div class="container mx-auto px-6 relative z-10 max-w-4xl text-white text-center">
+                <h1 class="text-5xl font-bold mb-6">Ilaj-bil-Ghiza</h1>
+                <p class="text-xl mb-8">Dietotherapy: Nourishing the Body for Optimal Health and Healing</p>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6 text-primary">What is Ilaj-bil-Ghiza?</h2>
+                        <p class="text-gray-600 mb-6">Ilaj-bil-Ghiza, or Dietotherapy, is a cornerstone of Unani medicine that recognizes food as the foundation of health and healing. This therapeutic approach emphasizes the strategic use of nutrition to maintain balance (Mizaj), prevent diseases, and treat various conditions through carefully planned dietary regimens.</p>
+                        <p class="text-gray-600 mb-6">The term "Ghiza" refers to nourishment, highlighting the belief that proper nutrition is essential for the body's natural healing processes and overall well-being.</p>
+                    </div>
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Zm9vZHxlbnwwfHwwfHx8MA%3D%3D" alt="Healthy Food" class="w-full h-96 object-cover rounded-lg shadow-lg" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <h2 class="text-3xl font-bold text-center mb-16 text-primary">Principles of Ilaj-bil-Ghiza</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-restaurant-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Balanced Nutrition</h3>
+                        <p class="text-gray-600 mb-4">Careful selection of foods that balance the four humors (Dam, Safra, Balgham, Sauda) to maintain optimal health.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-time-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Timing & Quantity</h3>
+                        <p class="text-gray-600 mb-4">Proper timing of meals and appropriate portion sizes to support digestion and nutrient absorption.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-leaf-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Seasonal Foods</h3>
+                        <p class="text-gray-600 mb-4">Incorporating seasonal and locally sourced foods that align with natural cycles and individual constitution.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-heart-pulse-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Individualized Plans</h3>
+                        <p class="text-gray-600 mb-4">Customized dietary recommendations based on age, gender, health condition, and personal temperament.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-refresh-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Digestive Health</h3>
+                        <p class="text-gray-600 mb-4">Focus on foods that support healthy digestion and prevent digestive disorders through proper food combinations.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-shield-check-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Preventive Nutrition</h3>
+                        <p class="text-gray-600 mb-4">Dietary strategies to strengthen immunity and prevent diseases before they manifest.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGhlcmJhbCUyMGZvb2R8ZW58MHx8MHx8fDA%3D" alt="Herbal Foods" class="w-full h-96 object-cover rounded-lg shadow-lg" />
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6 text-primary">Benefits of Ilaj-bil-Ghiza</h2>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Holistic Healing:</strong> Addresses root causes of health issues through nutritional balance and natural foods.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Improved Digestion:</strong> Enhances digestive function and nutrient absorption for better overall health.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Weight Management:</strong> Supports healthy weight through balanced nutrition and portion control.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Chronic Disease Support:</strong> Helps manage conditions like diabetes, hypertension, and digestive disorders.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-primary text-xl mr-3 mt-1"></i>
+                                <span><strong>Enhanced Immunity:</strong> Strengthens the body's natural defenses through nutrient-rich foods.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-primary text-white">
+            <div class="container mx-auto px-6 max-w-4xl text-center">
+                <h2 class="text-3xl font-bold mb-6">Transform Your Health Through Nutrition</h2>
+                <p class="text-xl mb-8">Discover how personalized dietotherapy can revolutionize your well-being and vitality.</p>
+                <a href="unani.html#contact" class="inline-block bg-white text-primary px-8 py-3 rounded-button hover:bg-gray-100 transition text-lg font-semibold">Schedule Your Consultation</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">UnaniCare</h3>
+                    <p class="text-gray-400">Providing holistic healthcare through ancient Unani wisdom and modern medical understanding.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="unani.html#about" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="unani.html#treatments" class="hover:text-white transition">Treatments</a></li>
+                        <li><a href="unani.html#services" class="hover:text-white transition">Services</a></li>
+                        <li><a href="unani.html#contact" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Consultation & Diagnosis</li>
+                        <li>Chronic Disease Management</li>
+                        <li>Women's Health</li>
+                        <li>Detoxification Therapy</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>+91 98765 43210</p>
+                        <p>info@unanicare.com</p>
+                        <p>123 Wellness Lane<br>Indore, MP - 452001</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 UnaniCare. All rights reserved. | Designed for holistic healthcare.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

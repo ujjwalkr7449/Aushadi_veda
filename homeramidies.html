@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Home Remedies</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 400px;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            width: 250px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        #plant-info {
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        #plant-info img {
+            max-width: 200px;
+            margin-bottom: 10px;
+        }
+
+        #plant-info p {
+            margin-bottom: 8px;
+        }
+
+        .loading {
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <input type="text" id="plantInput" placeholder="Enter plant name" value="Holy Basil">
+        <button id="getPlantInfo">Get Remedies</button>
+        <div id="plant-info"></div>
+        <div class="loading" id="loading" style="display:none;">Loading...</div>
+    </div>
+
+    <script>
+        document.getElementById('getPlantInfo').addEventListener('click', function() {
+            const plantName = document.getElementById('plantInput').value.toLowerCase();
+
+            document.getElementById('plant-info').innerHTML = '';
+            document.getElementById('loading').style.display = 'block';
+
+            // Remedies for Holy Basil (Tulsi)
+            if (plantName === "holy basil" || plantName === "tulsi") {
+                document.getElementById('loading').style.display = 'none';
+                const plantDescription = `
+                    <h3>Holy Basil (Tulsi)</h3>
+                    <img src="tulsi.jpg" alt="Holy Basil">
+                    <p><strong>Description:</strong> Holy Basil, also known as Tulsi, is an aromatic plant in the family Lamiaceae. 
+                    It is native to the Indian subcontinent and widely cultivated throughout the Southeast Asian tropics. It is revered in Hindu culture for its medicinal properties.</p>
+                    <h4>Home Remedies:</h4>
+                    <ul>
+                        <li><strong>Tulsi Tea for Colds:</strong> Boil a few fresh Tulsi leaves in water and drink as tea to alleviate cold symptoms and respiratory issues.</li>
+                        <li><strong>Tulsi Water for Immunity:</strong> Soak Tulsi leaves in water overnight and drink the infused water in the morning to boost immunity.</li>
+                        <li><strong>Tulsi Paste for Skin:</strong> Crush fresh Tulsi leaves and apply them as a paste on acne or skin irritations for relief.</li>
+                        <li><strong>Tulsi Oil for Stress Relief:</strong> Add a few drops of Tulsi oil to your bath or use it in a diffuser to reduce stress and anxiety.</li>
+                    </ul>
+                `;
+                document.getElementById('plant-info').innerHTML = plantDescription;
+
+            // Remedies for Turmeric
+            } else if (plantName === "turmeric"|| plantName === "curcuma longa") {
+                document.getElementById('loading').style.display = 'none';
+                const plantDescription = `
+                    <h3>Turmeric (Curcuma longa)</h3>
+                    <img src="madicens_plants/haldi.jpg" alt="Turmeric">
+                    <p><strong>Description:</strong> Turmeric is a flowering plant of the ginger family, Zingiberaceae. 
+                    The roots of the plant are used in cooking and medicinally as a powerful anti-inflammatory agent.</p>
+                    <h4>Home Remedies:</h4>
+                    <ul>
+                        <li><strong>Turmeric Paste for Skin:</strong> Mix turmeric powder with honey or yogurt and apply it to your skin for a natural glow and acne relief.</li>
+                        <li><strong>Turmeric Tea for Inflammation:</strong> Boil turmeric powder or fresh turmeric root in water, add lemon and honey, and drink to reduce inflammation and boost immunity.</li>
+                        <li><strong>Turmeric Milk for Cold Relief:</strong> Mix a teaspoon of turmeric powder in warm milk and drink before bed to relieve cold and sore throat symptoms.</li>
+                        <li><strong>Turmeric Face Mask:</strong> Combine turmeric with gram flour and water to make a paste. Apply it to your face to help remove dead skin cells and brighten the complexion.</li>
+                    </ul>
+                `;
+                document.getElementById('plant-info').innerHTML = plantDescription;
+
+            // Remedies for Ashwagandha
+            } else if (plantName === "ashwagandha"|| plantName === "withania somnifera") {
+                document.getElementById('loading').style.display = 'none';
+                const plantDescription = `
+                    <h3>Ashwagandha (Withania somnifera)</h3>
+                    <img src="madicens_plants/ashwa.jpg" alt="Ashwagandha">
+                    <p><strong>Description:</strong> Ashwagandha is an ancient medicinal herb. It's classified as an adaptogen, meaning it can help your body manage stress. It's also known for various other health benefits.</p>
+                    <h4>Home Remedies:</h4>
+                    <ul>
+                        <li><strong>Ashwagandha Powder with Milk:</strong> Mix a teaspoon of Ashwagandha powder in warm milk and drink before bed to reduce stress and improve sleep.</li>
+                        <li><strong>Ashwagandha Tea:</strong> Boil Ashwagandha root or powder in water and drink as tea to boost immunity and energy.</li>
+                        <li><strong>Ashwagandha Paste for Wounds:</strong> Apply a paste of Ashwagandha powder and water on wounds or skin inflammations for healing.</li>
+                    </ul>
+                `;
+                document.getElementById('plant-info').innerHTML = plantDescription;
+
+            // Remedies for Aloe Vera
+            } else if (plantName === "aloe vera"|| plantName === "aloevera") {
+                document.getElementById('loading').style.display = 'none';
+                const plantDescription = `
+                    <h3>Aloe Vera (Aloe barbadensis)</h3>
+                    <img src="madicens_plants/alovae.jpg.jpg" alt="Aloe Vera">
+                    <p><strong>Description:</strong> Aloe Vera is a succulent plant species. The gel from its leaves is widely used for skin healing and various health benefits.</p>
+                    <h4>Home Remedies:</h4>
+                    <ul>
+                        <li><strong>Aloe Vera Gel for Burns:</strong> Apply fresh Aloe Vera gel directly to burns or sunburns for soothing relief.</li>
+                        <li><strong>Aloe Vera Juice for Digestion:</strong> Drink Aloe Vera juice to improve digestion and relieve constipation.</li>
+                        <li><strong>Aloe Vera Face Mask:</strong> Mix Aloe Vera gel with honey or lemon juice and apply as a face mask for glowing skin.</li>
+                    </ul>
+                `;
+                document.getElementById('plant-info').innerHTML = plantDescription;
+            // Remedies for Neem
+            } else if (plantName === "neem"|| plantName === "azadirachta indica") {
+                document.getElementById('loading').style.display = 'none';
+                const plantDescription = `
+                    <h3>Neem (Azadirachta indica)</h3>
+                    <img src="madicens_plants/neem.jpg" alt="Neem">
+                    <p><strong>Description:</strong> Neem is a tree native to the Indian subcontinent. Its leaves, bark, and seeds are used in traditional medicine for various ailments.</p>
+                    <h4>Home Remedies:</h4>
+                    <ul>
+                        <li><strong>Neem Paste for Skin Infections:</strong> Apply a paste of Neem leaves on skin infections or rashes for relief.</li>
+                        <li><strong>Neem Tea for Blood Purification:</strong> Boil Neem leaves in water and drink as tea to purify blood.</li>
+                        <li><strong>Neem Oil for Hair:</strong> Apply Neem oil to the scalp to treat dandruff and promote hair growth.</li>
+                    </ul>
+                `;
+                document.getElementById('plant-info').innerHTML = plantDescription;
+
+            } else {
+                document.getElementById('loading').style.display = 'none';
+                document.getElementById('plant-info').innerHTML = '<p>No remedies found for the entered plant name. Try "Holy Basil", "Tulsi", "Turmeric", "Ashwagandha", "Aloe Vera", or "Neem".</p>';
+            }
+        });
+    </script>
+</body>
+</html>

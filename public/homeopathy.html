@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homeopathy Healing | Find a Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4AC91C',
+                        secondary: '#8DD3C7'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before {
+            /* A default icon if one fails to load */
+            content: "\f3c2";
+        }
+
+        .category-card:hover, .doctor-card:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+
+        .pacifico-font {
+            font-family: 'Pacifico', cursive;
+        }
+
+        /* Styles for the active filter tab */
+        .filter-tab.active {
+            background-color: #4AC91C;
+            color: white;
+        }
+
+        /* Animation keyframes for word movement */
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .animate-on-scroll.animate {
+            animation: slideInLeft 0.8s ease forwards;
+        }
+
+        /* Hover effects for text elements */
+        .hover-effect:hover {
+            transform: scale(1.05);
+            color: #4AC91C;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center">
+                    <a href="#" class="text-primary text-3xl pacifico-font">NaturaHeal</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-base font-medium">Home</a>
+                        <a href="#remedies" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-base font-medium">Remedies</a>
+                        <a href="#specialists" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-base font-medium">Find a Doctor</a>
+                        <a href="#schedule" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-base font-medium">Schedule</a>
+                        <a href="#contact" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-base font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                     <button onclick="location.href='#schedule'" class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-opacity-90 text-sm font-semibold cursor-pointer">
+                         Book Now
+                     </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="relative overflow-hidden bg-gradient-to-r from-primary/10 to-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h1 class="text-4xl font-bold text-gray-900 mb-6 animate-on-scroll hover-effect">Discover Natural Healing Through Homeopathy</h1>
+                    <p class="text-lg text-gray-600 mb-8 animate-on-scroll hover-effect">Explore our comprehensive guide to homeopathic remedies,
+                        backed by centuries of natural healing tradition and modern scientific understanding.</p>
+                    <button onclick="location.href='remedies.html'" class="bg-primary text-white px-6 py-3 !rounded-button hover:bg-opacity-90 cursor-pointer">
+                        Explore Remedies
+                    </button>
+                </div>
+                <div class="relative h-96">
+                    <img src="https://public.readdy.ai/ai/img_res/52cfd75b5f703d27bc1e6d5502e63db8.jpg"
+                        class="absolute inset-0 w-full h-full object-cover rounded-lg shadow-xl"
+                        alt="Homeopathic remedies">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="remedies" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-12 animate-on-scroll hover-effect">Homeopathic Medicine Categories</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div onclick="alert('Category: Plant-based Remedies\nNatural remedies derived from various plants, herbs, and flowers, harnessing their healing properties for holistic wellness.')" class="category-card bg-white p-6 rounded-lg shadow-lg cursor-pointer flex flex-col items-center text-center">
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=400&q=60" alt="Plant-based remedies" class="w-24 h-24 rounded-full mb-4 object-cover shadow-md">
+                <h3 class="text-xl font-semibold mb-2">Plant-based Remedies</h3>
+                <p class="text-gray-600 mb-4 max-w-xs">Natural remedies derived from various plants, herbs, and flowers, harnessing their healing properties for holistic wellness.</p>
+            </div>
+            <div onclick="alert('Category: Mineral Remedies\nRemedies formulated from naturally occurring minerals and elements, used to restore balance and support the body\'s natural healing.')" class="category-card bg-white p-6 rounded-lg shadow-lg cursor-pointer flex flex-col items-center text-center">
+                <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=400&q=60" alt="Mineral remedies" class="w-24 h-24 rounded-full mb-4 object-cover shadow-md">
+                <h3 class="text-xl font-semibold mb-2">Mineral Remedies</h3>
+                <p class="text-gray-600 mb-4 max-w-xs">Remedies formulated from naturally occurring minerals and elements, used to restore balance and support the body's natural healing.</p>
+            </div>
+            <div onclick="alert('Category: Animal-derived Remedies\nHomeopathic preparations made from animal sources, carefully processed to provide therapeutic benefits in natural healing.')" class="category-card bg-white p-6 rounded-lg shadow-lg cursor-pointer flex flex-col items-center text-center">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=60" alt="Animal-derived remedies" class="w-24 h-24 rounded-full mb-4 object-cover shadow-md">
+                <h3 class="text-xl font-semibold mb-2">Animal-derived Remedies</h3>
+                <p class="text-gray-600 mb-4 max-w-xs">Homeopathic preparations made from animal sources, carefully processed to provide therapeutic benefits in natural healing.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div id="specialists" class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-4 animate-on-scroll hover-effect">Find Our Specialists</h2>
+            <p class="text-center text-gray-600 text-lg mb-12 animate-on-scroll hover-effect">Expert practitioners combining homeopathic principles with specialized care.</p>
+            
+            <div id="filter-tabs" class="flex flex-wrap justify-center gap-2 md:gap-4 mb-12">
+                <button data-filter="all" class="filter-tab active px-4 py-2 font-medium text-gray-700 bg-white rounded-full shadow-sm hover:bg-primary/10 transition">All</button>
+                <button data-filter="cardiologist" class="filter-tab px-4 py-2 font-medium text-gray-700 bg-white rounded-full shadow-sm hover:bg-primary/10 transition">Cardiologist</button>
+                <button data-filter="dermatologist" class="filter-tab px-4 py-2 font-medium text-gray-700 bg-white rounded-full shadow-sm hover:bg-primary/10 transition">Dermatologist</button>
+                <button data-filter="neurologist" class="filter-tab px-4 py-2 font-medium text-gray-700 bg-white rounded-full shadow-sm hover:bg-primary/10 transition">Neurologist</button>
+                <button data-filter="psychiatrist" class="filter-tab px-4 py-2 font-medium text-gray-700 bg-white rounded-full shadow-sm hover:bg-primary/10 transition">Psychiatrist</button>
+                <button data-filter="oncologist" class="filter-tab px-4 py-2 font-medium text-gray-700 bg-white rounded-full shadow-sm hover:bg-primary/10 transition">Oncologist</button>
+            </div>
+
+            <div id="doctor-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <div class="doctor-card bg-white p-6 rounded-lg shadow-lg text-center" data-category="cardiologist">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&auto=format&fit=crop&q=60" alt="Dr. Sarah Chen" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. Sarah Chen</h3>
+                    <p class="text-primary font-semibold mb-3">Homeopathic Cardiologist</p>
+                    <p class="text-gray-600 mb-4 text-sm">Specializes in natural support for cardiovascular health and circulation issues.</p>
+                    <button onclick="alert('Dr. Sarah Chen: Specializes in natural support for cardiovascular health and circulation issues. Experience: 15 years. Contact: sarah@naturaheal.com')" class="w-full bg-primary/10 text-primary px-4 py-2 !rounded-button hover:bg-primary hover:text-white transition cursor-pointer">View Profile</button>
+                </div>
+                <div class="doctor-card bg-white p-6 rounded-lg shadow-lg text-center" data-category="cardiologist">
+                    <img src="https://images.unsplash.com/photo-1659353887222-630895f23cc5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHBpY3R1cmUlMjBvZiUyMGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D" alt="Dr. David Lee" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. David Lee</h3>
+                    <p class="text-primary font-semibold mb-3">Homeopathic Cardiologist</p>
+                    <p class="text-gray-600 mb-4 text-sm">Focuses on holistic heart wellness and managing hypertension naturally.</p>
+                    <button onclick="alert('Dr. David Lee: Focuses on holistic heart wellness and managing hypertension naturally. Experience: 12 years. Contact: david@naturaheal.com')" class="w-full bg-primary/10 text-primary px-4 py-2 !rounded-button hover:bg-primary hover:text-white transition cursor-pointer">View Profile</button>
+                </div>
+
+                <div class="doctor-card bg-white p-6 rounded-lg shadow-lg text-center" data-category="dermatologist">
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=500&auto=format&fit=crop&q=60" alt="Dr. Marcus Evans" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. Marcus Evans</h3>
+                    <p class="text-primary font-semibold mb-3">Homeopathic Dermatologist</p>
+                    <p class="text-gray-600 mb-4 text-sm">Expert in treating chronic skin conditions like eczema and psoriasis with natural remedies.</p>
+                    <button onclick="alert('Dr. Marcus Evans: Expert in treating chronic skin conditions like eczema and psoriasis with natural remedies. Experience: 14 years. Contact: marcus@naturaheal.com')" class="w-full bg-primary/10 text-primary px-4 py-2 !rounded-button hover:bg-primary hover:text-white transition cursor-pointer">View Profile</button>
+                </div>
+                 <div class="doctor-card bg-white p-6 rounded-lg shadow-lg text-center" data-category="dermatologist">
+                    <img src="https://media.istockphoto.com/id/1270790502/photo/medical-concept-of-indian-beautiful-female-doctor-with-note-book.webp?a=1&b=1&s=612x612&w=0&k=20&c=fg_7luuQzYkY9AOwJDtX817uZTIDoFdKgTVG-kIf7BA=" alt="Dr. Olivia Garcia" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. Olivia Garcia</h3>
+                    <p class="text-primary font-semibold mb-3">Homeopathic Dermatologist</p>
+                    <p class="text-gray-600 mb-4 text-sm">Dedicated to resolving acne, rashes, and allergies through gentle, internal healing.</p>
+                    <button onclick="alert('Dr. Olivia Garcia: Dedicated to resolving acne, rashes, and allergies through gentle, internal healing. Experience: 13 years. Contact: olivia@naturaheal.com')" class="w-full bg-primary/10 text-primary px-4 py-2 !rounded-button hover:bg-primary hover:text-white transition cursor-pointer">View Profile</button>
+                </div>
+                
+                <div class="doctor-card bg-white p-6 rounded-lg shadow-lg text-center" data-category="neurologist">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&auto=format&fit=crop&q=60" alt="Dr. Ben Carter" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. Ben Carter</h3>
+                    <p class="text-primary font-semibold mb-3">Homeopathic Neurologist</p>
+                    <p class="text-gray-600 mb-4 text-sm">Provides support for migraines, neuropathy, and nerve-related disorders.</p>
+                    <button onclick="alert('Dr. Ben Carter: Provides support for migraines, neuropathy, and nerve-related disorders. Experience: 16 years. Contact: ben@naturaheal.com')" class="w-full bg-primary/10 text-primary px-4 py-2 !rounded-button hover:bg-primary hover:text-white transition cursor-pointer">View Profile</button>
+                </div>
+                 <div class="doctor-card bg-white p-6 rounded-lg shadow-lg text-center" data-category="neurologist">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&auto=format&fit=crop&q=60" alt="Dr. Jessica Patel" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. Jessica Patel</h3>
+                    <p class="text-primary font-semibold mb-3">Homeopathic Neurologist</p>
+                    <p class="text-gray-600 mb-4 text-sm">Focuses on holistic care for seizure disorders and cognitive health challenges.</p>
+                    <button onclick="alert('Dr. Jessica Patel: Focuses on holistic care for seizure disorders and cognitive health challenges. Experience: 17 years. Contact: jessica@naturaheal.com')" class="w-full bg-primary/10 text-primary px-4 py-2 !rounded-button hover:bg-primary hover:text-white transition cursor-pointer">View Profile</button>
+                </div>
+
+                <div class="doctor-card bg-white p-6 rounded-lg shadow-lg text-center" data-category="psychiatrist">
+                    <img src="https://images.unsplash.com/photo-1659353887238-d6c8506a1b5b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDR8fHBpY3R1cmUlMjBvZiUyMGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D" alt="Dr. Aisha Khan" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. Aisha Khan</h3>
+                    <p class="text-primary font-semibold mb-3">Homeopathic Psychiatrist</p>
+                    <p class="text-gray-600 mb-4 text-sm">Compassionate care for anxiety, depression, and stress using constitutional remedies.</p>
+                    <button onclick="alert('Dr. Aisha Khan: Compassionate care for anxiety, depression, and stress using constitutional remedies. Experience: 18 years. Contact: aisha@naturaheal.com')" class="w-full bg-primary/10 text-primary px-4 py-2 !rounded-button hover:bg-primary hover:text-white transition cursor-pointer">View Profile</button>
+                </div>
+                 <div class="doctor-card bg-white p-6 rounded-lg shadow-lg text-center" data-category="psychiatrist">
+                    <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=500&auto=format&fit=crop&q=60" alt="Dr. Robert Harris" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. Robert Harris</h3>
+                    <p class="text-primary font-semibold mb-3">Homeopathic Psychiatrist</p>
+                    <p class="text-gray-600 mb-4 text-sm">Aids in managing emotional wellness, trauma, and sleep disorders naturally.</p>
+                    <button onclick="alert('Dr. Robert Harris: Aids in managing emotional wellness, trauma, and sleep disorders naturally. Experience: 19 years. Contact: robert@naturaheal.com')" class="w-full bg-primary/10 text-primary px-4 py-2 !rounded-button hover:bg-primary hover:text-white transition cursor-pointer">View Profile</button>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <div id="schedule" class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12 animate-on-scroll hover-effect">Schedule Your Appointment</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-semibold mb-6">Available Time Slots</h3>
+                    <div class="space-y-4">
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Sarah Chen - Cardiologist</h4>
+                            <p class="text-gray-600">Monday, Wednesday, Friday: 9:00 AM - 5:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. David Lee - Cardiologist</h4>
+                            <p class="text-gray-600">Tuesday, Thursday: 10:00 AM - 4:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Marcus Evans - Dermatologist</h4>
+                            <p class="text-gray-600">Monday, Tuesday, Friday: 8:00 AM - 3:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Olivia Garcia - Dermatologist</h4>
+                            <p class="text-gray-600">Wednesday, Thursday: 9:00 AM - 2:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Ben Carter - Neurologist</h4>
+                            <p class="text-gray-600">Monday, Wednesday, Friday: 11:00 AM - 6:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Jessica Patel - Neurologist</h4>
+                            <p class="text-gray-600">Tuesday, Thursday: 10:00 AM - 5:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Aisha Khan - Psychiatrist</h4>
+                            <p class="text-gray-600">Monday, Tuesday, Thursday: 9:00 AM - 4:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Robert Harris - Psychiatrist</h4>
+                            <p class="text-gray-600">Wednesday, Friday: 10:00 AM - 3:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Samuel Wright - Oncologist</h4>
+                            <p class="text-gray-600">Monday, Wednesday: 8:00 AM - 2:00 PM</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg shadow">
+                            <h4 class="font-semibold">Dr. Maria Rodriguez - Oncologist</h4>
+                            <p class="text-gray-600">Tuesday, Thursday, Friday: 9:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-6">Book Your Appointment</h3>
+                    <form id="appointment-form" class="bg-gray-50 p-6 rounded-lg shadow">
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Name</label>
+                            <input type="text" class="w-full px-3 py-2 border rounded-lg" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-3 py-2 border rounded-lg" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Phone</label>
+                            <input type="tel" class="w-full px-3 py-2 border rounded-lg" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Preferred Doctor</label>
+                            <select class="w-full px-3 py-2 border rounded-lg" required>
+                                <option value="">Select Doctor</option>
+                                <option value="sarah">Dr. Sarah Chen</option>
+                                <option value="david">Dr. David Lee</option>
+                                <option value="marcus">Dr. Marcus Evans</option>
+                                <option value="olivia">Dr. Olivia Garcia</option>
+                                <option value="ben">Dr. Ben Carter</option>
+                                <option value="jessica">Dr. Jessica Patel</option>
+                                <option value="aisha">Dr. Aisha Khan</option>
+                                <option value="robert">Dr. Robert Harris</option>
+                                <option value="samuel">Dr. Samuel Wright</option>
+                                <option value="maria">Dr. Maria Rodriguez</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Preferred Date</label>
+                            <input type="date" class="w-full px-3 py-2 border rounded-lg" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Preferred Time</label>
+                            <select class="w-full px-3 py-2 border rounded-lg" required>
+                                <option value="">Select Time</option>
+                                <option value="9">9:00 AM</option>
+                                <option value="10">10:00 AM</option>
+                                <option value="11">11:00 AM</option>
+                                <option value="12">12:00 PM</option>
+                                <option value="1">1:00 PM</option>
+                                <option value="2">2:00 PM</option>
+                                <option value="3">3:00 PM</option>
+                                <option value="4">4:00 PM</option>
+                                <option value="5">5:00 PM</option>
+                                <option value="6">6:00 PM</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 mb-2">Message</label>
+                            <textarea class="w-full px-3 py-2 border rounded-lg" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white px-4 py-2 rounded-button hover:bg-opacity-90">Book Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact" class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 animate-on-scroll hover-effect">Ready to Start Your Natural Healing Journey?</h2>
+                <p class="mt-4 text-lg text-gray-600 animate-on-scroll hover-effect">Connect with our certified homeopathic practitioners for
+                    personalized guidance.</p>
+            </div>
+            <div class="flex justify-center">
+                <button onclick="location.href='#schedule'" 
+                    class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-opacity-90 text-lg font-semibold cursor-pointer">
+                    Schedule a Consultation
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl pacifico-font text-primary">NaturaHeal</h3>
+                    <p class="mt-2 text-gray-400">Your partner in natural and holistic wellness.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase">Quick Links</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#remedies" class="text-gray-400 hover:text-white">Remedies</a></li>
+                        <li><a href="#specialists" class="text-gray-400 hover:text-white">Find a Doctor</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase">Contact</h4>
+                    <ul class="mt-4 space-y-2 text-gray-400">
+                        <li>123 Wellness Lane, Indore</li>
+                        <li>Phone: (555) 123-4567</li>
+                        <li>Email: contact@naturaheal.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold tracking-wider uppercase">Follow Us</h4>
+                    <div class="flex mt-4 space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="ri-facebook-fill text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="ri-twitter-fill text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="ri-instagram-line text-xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 NaturaHeal. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            const doctorCards = document.querySelectorAll('.doctor-card');
+
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Update active state for tabs
+                    filterTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const filter = this.getAttribute('data-filter');
+
+                    // Filter doctor cards
+                    doctorCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        if (filter === 'all' || filter === category) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Appointment form handling
+            const appointmentForm = document.getElementById('appointment-form');
+            appointmentForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Appointment booked successfully! We will contact you soon.');
+                this.reset();
+            });
+
+            // IntersectionObserver for animate-on-scroll
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate');
+                    }
+                });
+            });
+
+            document.querySelectorAll('.animate-on-scroll').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>

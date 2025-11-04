@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unani Medicine - Ancient Healing Wisdom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D5A27',
+                        secondary: '#8B4513'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        .treatment-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .branch-card {
+            scroll-snap-align: start;
+        }
+
+        .branches-container {
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none;
+        }
+
+        .branches-container::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="bg-white min-h-screen">
+    <main>
+        <section class="relative h-[600px] flex items-center"
+            style="background-image: url('https://public.readdy.ai/ai/img_res/9fbfb52f7d646b6d41985682444bbe43.jpg'); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="max-w-2xl text-white">
+                    <h1 class="text-5xl font-bold mb-6">Discover the Ancient Wisdom of Unani Medicine</h1>
+                    <p class="text-xl mb-8">Experience the time-tested healing traditions that have been perfected over
+                        centuries. Unani medicine offers a natural and holistic approach to wellness, combining ancient
+                        wisdom with modern understanding.</p>
+                    <button
+                        class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-button text-lg font-semibold cursor-pointer">Learn
+                        More</button>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-16">Main Treatment Methods</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="treatment-card bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <img src="https://public.readdy.ai/ai/img_res/7a4933205beb36e35a10be8dbec5e5fd.jpg"
+                            alt="Ilaj-bil-Tadbeer" class="w-full h-48 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-semibold mb-4">Ilaj-bil-Tadbeer</h3>
+                        <p class="text-gray-600 mb-6">Regimental therapy focusing on lifestyle modifications and natural
+                            healing processes through various physical methods.</p>
+                        <button class="text-primary font-semibold flex items-center cursor-pointer">
+                            Learn More
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </button>
+                    </div>
+                    <div class="treatment-card bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <img src="https://public.readdy.ai/ai/img_res/ea918762c738f579220d616e70880179.jpg"
+                            alt="Ilaj-bil-Ghiza" class="w-full h-48 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-semibold mb-4">Ilaj-bil-Ghiza</h3>
+                        <p class="text-gray-600 mb-6">Dietotherapy that emphasizes the role of nutrition in maintaining
+                            health and treating diseases through specialized dietary plans.</p>
+                        <button class="text-primary font-semibold flex items-center cursor-pointer">
+                            Learn More
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </button>
+                    </div>
+                    <div class="treatment-card bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <img src="https://public.readdy.ai/ai/img_res/a2a83d54d6736d7cb5039a25af6b5f66.jpg"
+                            alt="Ilaj-bil-Dawa" class="w-full h-48 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-semibold mb-4">Ilaj-bil-Dawa</h3>
+                        <p class="text-gray-600 mb-6">Pharmacotherapy using natural medicines derived from herbs,
+                            minerals, and animal sources to restore balance in the body.</p>
+                        <button class="text-primary font-semibold flex items-center cursor-pointer">
+                            Learn More
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </button>
+                    </div>
+                    <div class="treatment-card bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-all">
+                        <img src="https://public.readdy.ai/ai/img_res/166001acc1136e0bb223d8a7d1283391.jpg"
+                            alt="Jarahat" class="w-full h-48 object-cover rounded-lg mb-6">
+                        <h3 class="text-xl font-semibold mb-4">Jarahat</h3>
+                        <p class="text-gray-600 mb-6">Traditional surgical procedures combined with modern techniques
+                            for effective treatment of various conditions.</p>
+                        <button class="text-primary font-semibold flex items-center cursor-pointer">
+                            Learn More
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-16">Specialized Branches</h2>
+                <div class="branches-container overflow-x-auto flex space-x-6 pb-8">
+                    <div class="branch-card flex-none w-80 bg-white rounded-lg shadow-sm">
+                        <img src="https://public.readdy.ai/ai/img_res/a76bd219bbdd3b58c95eb693ee873cb0.jpg"
+                            alt="Internal Medicine" class="w-full h-48 object-cover rounded-t-lg">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-3">Moalajat</h3>
+                            <p class="text-gray-600 mb-4">Internal medicine focusing on diagnosis and non-surgical
+                                treatment of diseases.</p>
+                            <button class="text-primary font-semibold cursor-pointer">Explore Branch</button>
+                        </div>
+                    </div>
+                    <div class="branch-card flex-none w-80 bg-white rounded-lg shadow-sm">
+                        <img src="https://public.readdy.ai/ai/img_res/95f6e08d1d8dd435b54b52bac57f0f35.jpg"
+                            alt="Eye, Ear, Nose" class="w-full h-48 object-cover rounded-t-lg">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-3">Ain, Uzn, Anf</h3>
+                            <p class="text-gray-600 mb-4">Specialized treatment for eye, ear, and nose related
+                                conditions.</p>
+                            <button class="text-primary font-semibold cursor-pointer">Explore Branch</button>
+                        </div>
+                    </div>
+                    <div class="branch-card flex-none w-80 bg-white rounded-lg shadow-sm">
+                        <img src="https://public.readdy.ai/ai/img_res/245f06c69e7f825bf57f8a5f8b8b778e.jpg"
+                            alt="Pathology" class="w-full h-48 object-cover rounded-t-lg">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-3">Ilmul Amraz</h3>
+                            <p class="text-gray-600 mb-4">Study of diseases, their causes, and manifestations in the
+                                body.</p>
+                            <button class="text-primary font-semibold cursor-pointer">Explore Branch</button>
+                        </div>
+                    </div>
+                    <div class="branch-card flex-none w-80 bg-white rounded-lg shadow-sm">
+                        <img src="https://public.readdy.ai/ai/img_res/6377e19f1afdf79adcd1918e3f5b152a.jpg"
+                            alt="Pharmacology" class="w-full h-48 object-cover rounded-t-lg">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-3">Ilmul Advia</h3>
+                            <p class="text-gray-600 mb-4">Study of medicinal substances and their effects on the human
+                                body.</p>
+                            <button class="text-primary font-semibold cursor-pointer">Explore Branch</button>
+                        </div>
+                    </div>
+                    <div class="branch-card flex-none w-80 bg-white rounded-lg shadow-sm">
+                        <img src="https://public.readdy.ai/ai/img_res/33c1ec730516853ad87b7c21f2391dca.jpg"
+                            alt="Obstetrics & Gynecology" class="w-full h-48 object-cover rounded-t-lg">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-3">Qabalat wa Amraz-e-Niswan</h3>
+                            <p class="text-gray-600 mb-4">Specialized care for women's health and pregnancy-related
+                                conditions.</p>
+                            <button class="text-primary font-semibold cursor-pointer">Explore Branch</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-16">Benefits of Unani Medicine</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-plant-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Natural Healing</h3>
+                        <p class="text-gray-600">Utilizing nature's remedies to promote healing without harmful side
+                            effects. Our treatments work in harmony with your body's natural processes.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-mental-health-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Holistic Approach</h3>
+                        <p class="text-gray-600">Treating the whole person rather than just symptoms, considering
+                            physical, mental, and emotional well-being in every treatment plan.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="ri-history-line text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Time-Tested Methods</h3>
+                        <p class="text-gray-600">Centuries of proven effectiveness through traditional practices
+                            combined with modern scientific validation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
