@@ -9,6 +9,8 @@ venv/
 env/
 __pycache__/
 *.py[cod]
+*.egg-info/
+__pypackages__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -19,9 +21,23 @@ htmlcov/
 node_modules/
 frontend/node_modules/
 frontend/dist/
+frontend/build/
 frontend/.vite/
+.storybook-cache/
+.storybook-out/
+.turbo/
 coverage/
 playwright-report/
+
+# Other build and deployment output
+dist/
+build/
+out/
+target/
+.vercel/
+.netlify/
+.serverless/
+*.tsbuildinfo
 
 # Runtime uploads and local databases
 backend/media/
@@ -29,6 +45,7 @@ uploads/
 *.db
 *.sqlite
 *.sqlite3
+*.db-journal
 
 # Logs and temporary files
 *.log
@@ -38,6 +55,11 @@ yarn-error.log*
 pnpm-debug.log*
 *.tmp
 *.temp
+*.pid
+*.seed
+*.bak
+*.swp
+*~
 
 # OS and editor artifacts
 .DS_Store
